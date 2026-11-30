@@ -147,7 +147,7 @@ gdb --version
 Установите расширение C/C++ от Microsoft. Откройте .cpp-файл, нажмите F5 → C/C++ (GDB/LLDB) → C/C++: clang++ build and debug active file. VS Code создаст конфигурацию с путём /usr/bin/clang++.
 
 3. Ручной tasks.json (если нужно)
-
+```
 {
     "version": "2.0.0",
     "tasks": [
@@ -166,6 +166,7 @@ gdb --version
         }
     ]
 }
+```
 
 ---
 
